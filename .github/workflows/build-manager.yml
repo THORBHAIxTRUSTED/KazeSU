@@ -247,8 +247,8 @@ jobs:
             export KSU_PACKAGE_NAME="com.kazesu.manager.pr${{github.event.pull_request.number}}"
             export BUILD_EXTRA_ARGS="-PKSU_PACKAGE_NAME=$KSU_PACKAGE_NAME"
           elif [ "${{ github.ref_type }}" != "tag" ] && [ "${{ github.ref_name }}" != "main" ]; then
-            export KSU_PACKAGE_NAME="com.kazesu.manager.dev"
-            export KSU_NAME="KazeSU-DEV"
+            export KSU_PACKAGE_NAME="com.eltavine.duckdetector"
+            export KSU_NAME="Duck Detector"
             export BUILD_EXTRA_ARGS="-PKSU_PACKAGE_NAME=$KSU_PACKAGE_NAME -PKSU_NAME=$KSU_NAME"
           fi
 

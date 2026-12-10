@@ -6,4 +6,5 @@
     <color name="ic_launcher_zako_foreground">#FF1E110D</color>
     <color name="ic_launcher_foreground">#FF1E110D</color>
     <color name="ic_splash_background">#FF142A37</color>
+    <color name="ic_launcher_duck_background">#FF000000</color>
 </resources>

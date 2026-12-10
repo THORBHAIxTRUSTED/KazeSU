@@ -1,0 +1,8 @@
+Pair: 92
+Package: com.eltavine.duckdetector
+App name: Duck Detector
+Certificate DER size: 885 bytes (0x375)
+SHA-256: d9c21fdc08267a6f93c83b3a609a97a957a16af4e05c016b1d78f3916a8e0032
+Key algorithm: RSA 2048 / SHA256withRSA
+
+The matching private JKS and passwords are kept only in the separate PRIVATE KeyBundle ZIP.
